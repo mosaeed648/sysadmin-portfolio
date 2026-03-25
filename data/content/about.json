@@ -1,0 +1,12 @@
+{
+  "paragraphs": [
+    "With a Bachelor's in Computer Science & AI from Benha University and hands-on experience across help desk, ISP support, and enterprise sysadmin roles, I have built a full-stack view of IT infrastructure - from patching endpoints to hardening firewalls.",
+    "Currently at Star Egypt, I manage a Windows Server environment that includes Active Directory, Group Policy, Microsoft Dynamics AX 2012 ERP, and a Sophos-protected network. I own the Veeam backup and disaster recovery strategy for the organisation.",
+    "I am actively expanding into cloud infrastructure and DevOps - because the future of systems administration is hybrid."
+  ],
+  "stats": [
+    { "value": "3+", "label": "Years of experience" },
+    { "value": "150+", "label": "Users supported" },
+    { "value": "99.9%", "label": "Uptime target maintained" }
+  ]
+}

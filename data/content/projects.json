@@ -1,0 +1,23 @@
+[
+  {
+    "badges": ["Veeam", "Windows Server", "PowerShell"],
+    "title": "Enterprise Backup & Disaster Recovery",
+    "problem": "No automated backup strategy - manual processes risked data loss and extended recovery times.",
+    "solution": "Designed and configured Veeam Backup & Replication with automated job scheduling, off-site retention policies, and documented recovery validation procedures.",
+    "result": "Full data protection across all critical systems with tested RTO/RPO compliance and zero data loss incidents."
+  },
+  {
+    "badges": ["PowerShell", "Active Directory", "Group Policy"],
+    "title": "Automated User Onboarding System",
+    "problem": "Manual user provisioning was slow, inconsistent, and regularly caused permission errors on day one.",
+    "solution": "Built a PowerShell script that provisions AD accounts, assigns security groups, configures permissions, and applies GPO - triggered on HR request.",
+    "result": "Reduced onboarding time by approximately 60% and eliminated day-one permission errors entirely."
+  },
+  {
+    "badges": ["PowerShell", "Windows Server", "Task Scheduler"],
+    "title": "System Health Monitoring Dashboard",
+    "problem": "No proactive visibility into CPU, disk, or memory pressure - issues were only caught after user complaints.",
+    "solution": "Developed monitoring scripts tracking resource utilisation across all servers, alerting on threshold breaches, and logging to a centralised daily report.",
+    "result": "Enabled proactive maintenance scheduling and significantly reduced unplanned downtime incidents."
+  }
+]

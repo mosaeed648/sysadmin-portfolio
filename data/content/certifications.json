@@ -1,0 +1,32 @@
+[
+  {
+    "title": "BSc Computer Science & AI",
+    "subtitle": "Benha University · 2022",
+    "status": "completed"
+  },
+  {
+    "title": "Graduation Project: Malware Detection AI",
+    "subtitle": "Grade: Excellent",
+    "status": "completed"
+  },
+  {
+    "title": "Microsoft Azure Fundamentals (AZ-900)",
+    "subtitle": "Microsoft",
+    "status": "in-progress"
+  },
+  {
+    "title": "Cloud & DevOps Fundamentals",
+    "subtitle": "Professional Track",
+    "status": "in-progress"
+  },
+  {
+    "title": "Infrastructure Automation",
+    "subtitle": "Professional Track",
+    "status": "in-progress"
+  },
+  {
+    "title": "Advanced Linux Administration",
+    "subtitle": "Professional Track",
+    "status": "in-progress"
+  }
+]
