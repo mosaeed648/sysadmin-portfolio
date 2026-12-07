@@ -1,7 +1,7 @@
 {
   "name": "peronal-portfolio",
   "version": "1.0.0",
-  "description": "A fast, lightweight, accessible, single-page personal portfolio for **Mohamed Saeed**, an IT Infrastructure Engineer based in Cairo, Egypt. Built with semantic HTML5, modern CSS3, and vanilla JavaScript.",
+  "description": "A fast, lightweight, accessible, single-page personal portfolio for **Mohamed Saeed**, an IT Specialist based in Cairo, Egypt. Built with semantic HTML5, modern CSS3, and vanilla JavaScript.",
   "main": "index.js",
   "scripts": {
     "dev": "vite",

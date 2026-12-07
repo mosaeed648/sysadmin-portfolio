@@ -1,6 +1,6 @@
 # Mohamed Saeed — Personal Portfolio
 
-An award-style, editorial portfolio website for **Mohamed Saeed**, an IT Infrastructure Engineer based in Cairo, Egypt. Built with **Vite**, **GSAP + ScrollTrigger**, **Lenis**, semantic HTML5, and modern CSS.
+An award-style, editorial portfolio website for **Mohamed Saeed**, an IT Specialist based in Cairo, Egypt. Built with **Vite**, **GSAP + ScrollTrigger**, **Lenis**, semantic HTML5, and modern CSS.
 
 Positions Mohamed as a **Hybrid Cloud & Infrastructure Automation Engineer** for Egypt and the MENA region, utilizing a **"Calm control room"** infrastructure monitoring aesthetic.
 
