@@ -1467,7 +1467,7 @@ html.js .skills-row:not(.is-revealed)::after {
   word-break: break-all;
   position: relative;
   display: inline-block;
-  padding-bottom: 0.35rem;
+  padding-bottom: 0.75rem;
 }
 
 .email-huge-link::after {
