@@ -1,35 +1,23 @@
 {
-  "name": "personal-portfolio",
-  "version": "0.1.0",
-  "private": true,
+  "name": "peronal-portfolio",
+  "version": "1.0.0",
+  "description": "A fast, lightweight, accessible, single-page personal portfolio for **Mohamed Saeed**, an IT Infrastructure Engineer based in Cairo, Egypt. Built with semantic HTML5, modern CSS3, and vanilla JavaScript.",
+  "main": "index.js",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Mohamed Saeed",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.3.7",
+    "ws": "^8.22.2"
   },
   "dependencies": {
-    "@radix-ui/react-separator": "^1.1.7",
-    "@radix-ui/react-tabs": "^1.1.13",
-    "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "framer-motion": "^12.23.24",
-    "next": "16.2.1",
-    "next-themes": "^0.4.6",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "tailwind-merge": "^3.3.1"
-  },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.2.1",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.27"
   }
 }

@@ -1,0 +1,166 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4283 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 50 750 Tm
+(Mohamed Saeed) Tj
+/F2 11 Tf
+1 0 0 1 50 728 Tm
+(IT Infrastructure Engineer | Hybrid Cloud & Infrastructure Automation) Tj
+/F1 9 Tf
+1 0 0 1 50 713 Tm
+(Cairo, Egypt | mohamedelkorady94@gmail.com | linkedin.com/in/mohamedelkorady | github.com/mosaeed648) Tj
+/F1 8 Tf
+1 0 0 1 50 700 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 50 688 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 9 Tf
+1 0 0 1 50 672 Tm
+(IT Infrastructure Engineer with 2+ years of experience administering Windows-based infrastructure) Tj
+/F1 9 Tf
+1 0 0 1 50 659 Tm
+(for a multi-site organization of 9 branches and 2 factories. Hands-on with Windows Server, Active) Tj
+/F1 9 Tf
+1 0 0 1 50 646 Tm
+(Directory, Group Policy, VMware ESXi, Sophos Firewall, Veeam Backup, Zabbix monitoring and) Tj
+/F1 9 Tf
+1 0 0 1 50 633 Tm
+(Microsoft Dynamics AX 2012 R3. Automates repetitive tasks with PowerShell and holds AWS Certified) Tj
+/F1 9 Tf
+1 0 0 1 50 620 Tm
+(Solutions Architect - Associate and Cloud Practitioner certifications.) Tj
+/F1 8 Tf
+1 0 0 1 50 607 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 50 595 Tm
+(CORE SKILLS) Tj
+/F1 9 Tf
+1 0 0 1 50 579 Tm
+(Operating Systems & Directory: Windows Server, Active Directory, GPO, DHCP, DNS, IIS, RDS, Linux) Tj
+/F1 9 Tf
+1 0 0 1 50 566 Tm
+(Virtualization & Hardware: VMware ESXi / vSphere, Hyper-V, HPE ProLiant, IBM BladeCenter, SAN/NAS) Tj
+/F1 9 Tf
+1 0 0 1 50 553 Tm
+(Networking & Security: Sophos Firewall, FortiGate, OSPF, EIGRP, Port Forwarding, RDP Access) Tj
+/F1 9 Tf
+1 0 0 1 50 540 Tm
+(Backup & Monitoring: Veeam Backup & Replication, Zabbix 7.0, Telegram Alerting) Tj
+/F1 9 Tf
+1 0 0 1 50 527 Tm
+(Business Applications: Microsoft Dynamics AX 2012 R3 administration and client deployment) Tj
+/F1 9 Tf
+1 0 0 1 50 514 Tm
+(Scripting & Cloud: PowerShell, Python, FFmpeg | AWS \(EC2, VPC, S3, IAM\)) Tj
+/F1 8 Tf
+1 0 0 1 50 501 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 50 489 Tm
+(PROFESSIONAL EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 50 473 Tm
+(IT Infrastructure Engineer - Star Egypt, Cairo \(Dec 2025 - Present\)) Tj
+/F1 9 Tf
+1 0 0 1 50 459 Tm
+(- Administer Windows Server, Active Directory, and Group Policy across 9 branches and 2 factories) Tj
+/F1 9 Tf
+1 0 0 1 50 446 Tm
+(- Manage Sophos Firewall, Veeam Backup, and VMware ESXi hosts for production workloads) Tj
+/F1 9 Tf
+1 0 0 1 50 433 Tm
+(- Administer Dynamics AX 2012 R3; resolved critical session ID collision crashes in SysClientSessions) Tj
+/F1 9 Tf
+1 0 0 1 50 420 Tm
+(- Rolled out AX client configuration updates to 100+ user profiles using GPO and registry changes) Tj
+/F1 9 Tf
+1 0 0 1 50 407 Tm
+(- Deployed Zabbix 7.0 monitoring with Windows agents pushed via GPO, Veeam checks, and Telegram alerts) Tj
+/F1 9 Tf
+1 0 0 1 50 394 Tm
+(- Built screen-recording automation for RDS Terminal Server environment using FFmpeg and GPO) Tj
+/F2 10 Tf
+1 0 0 1 50 381 Tm
+(Technical Support Specialist - Telecom Egypt \(Mar 2025 - Aug 2025\)) Tj
+/F1 9 Tf
+1 0 0 1 50 367 Tm
+(- Provided technical support to end users and escalated infrastructure issues) Tj
+/F2 10 Tf
+1 0 0 1 50 354 Tm
+(IT Support Specialist - Modern Chemical Industries \(May 2024 - Jan 2025\)) Tj
+/F1 9 Tf
+1 0 0 1 50 340 Tm
+(- Built a PowerShell script that automated new-employee onboarding) Tj
+/F1 9 Tf
+1 0 0 1 50 327 Tm
+(- Provided day-to-day IT support for users, workstations, and network access) Tj
+/F1 8 Tf
+1 0 0 1 50 314 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 50 302 Tm
+(PROJECTS) Tj
+/F1 9 Tf
+1 0 0 1 50 286 Tm
+(Zabbix Monitoring Platform: Zabbix 7.0, VMware ESXi, Veeam, Telegram alerting and API dashboard) Tj
+/F1 9 Tf
+1 0 0 1 50 273 Tm
+(ESXi Home Lab: VMware ESXi 7.0.3, Windows Server, DHCP, DNS, IIS, point-to-point fiber link) Tj
+/F1 9 Tf
+1 0 0 1 50 260 Tm
+(Infrastructure Monitoring Dashboard: Python, Flask web dashboard and DVR monitoring script) Tj
+/F1 9 Tf
+1 0 0 1 50 247 Tm
+(Barcode Scanner Keyboard Filter: .NET 8, Windows Raw Input API hardware filter utility) Tj
+/F1 8 Tf
+1 0 0 1 50 234 Tm
+( ) Tj
+/F2 12 Tf
+1 0 0 1 50 222 Tm
+(CERTIFICATIONS & EDUCATION) Tj
+/F1 9 Tf
+1 0 0 1 50 206 Tm
+(- AWS Certified Solutions Architect - Associate \(Issued Oct 2026, Expires Oct 2029\)) Tj
+/F1 9 Tf
+1 0 0 1 50 193 Tm
+(- AWS Certified Cloud Practitioner \(Issued Aug 2026, Expires Aug 2029\)) Tj
+/F1 9 Tf
+1 0 0 1 50 180 Tm
+(- Bachelor of Science in Computer Science, Benha University \(2018 - 2022\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004586 00000 n 
+0000004656 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4731
+%%EOF
