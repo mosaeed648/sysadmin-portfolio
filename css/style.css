@@ -703,7 +703,7 @@ html.js .hero-reveal-init {
   position: relative;
   z-index: 2;
   margin-block: auto;
-  max-width: 820px;
+  max-width: 980px;
 }
 
 .hero-status-row {
@@ -723,7 +723,7 @@ html.js .hero-reveal-init {
 /* 12–16vw Giant 2-Line Name */
 .hero-name-giant {
   font-family: var(--font-display);
-  font-size: clamp(3.75rem, 12.5vw, 9.5rem);
+  font-size: clamp(2.6rem, 8.6vw, 7rem);
   font-weight: 600;
   line-height: 0.9;
   letter-spacing: -0.04em;
@@ -1670,7 +1670,7 @@ html.js .skills-row:not(.is-revealed)::after {
 
 @media (max-width: 600px) {
   .hero-name-giant {
-    font-size: clamp(3.25rem, 16vw, 4.5rem);
+    font-size: clamp(2.4rem, 11.5vw, 3.4rem);
     line-height: 0.95;
   }
   
@@ -1688,6 +1688,35 @@ html.js .skills-row:not(.is-revealed)::after {
     flex-direction: column;
     align-items: flex-start;
     gap: 1.5rem;
+  }
+}
+
+/* ==========================================================================
+   MOBILE REFINEMENTS (canvas legibility, anchor offset, diagram readability)
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* Decorative topology lines crossed the hero name and the status pill on phones */
+  .topology-canvas {
+    display: none;
+  }
+
+  /* Fixed 64px header hid the top of anchored sections */
+  html {
+    scroll-padding-top: 80px;
+  }
+}
+
+@media (max-width: 991px) {
+  /* SVG labels are 8-9px inside a 520px viewBox; keep them readable by scrolling */
+  .project-svg-diagram-wrapper {
+    overflow-x: auto;
+    max-width: 100%;
+    padding: 1rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .project-svg-diagram {
+    min-width: 480px;
   }
 }
 

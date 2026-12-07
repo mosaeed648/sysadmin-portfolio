@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initCustomCursor();
   }
 
-  // 13. Copy to Clipboard & Interactive Placeholders
+  // 13. Copy to Clipboard
   initInteractions();
 
   // 14. Mobile Navigation Drawer
@@ -522,8 +522,10 @@ function initActiveIndexSpy(lenis) {
         const targetEl = document.querySelector(targetId);
         if (targetEl) {
           e.preventDefault();
+          // On mobile the fixed header (64px) covered the top of the target section
+          const headerOffset = window.innerWidth <= 768 ? 80 : 0;
           if (lenis) {
-            lenis.scrollTo(targetEl, { offset: 0, duration: 1.2 });
+            lenis.scrollTo(targetEl, { offset: -headerOffset, duration: 1.2 });
           } else {
             targetEl.scrollIntoView({ behavior: 'smooth' });
           }
@@ -771,7 +773,7 @@ function initCustomCursor() {
 }
 
 /**
- * Copy to Clipboard & Interactive Placeholders
+ * Copy to Clipboard
  */
 function initInteractions() {
   const emailLink = document.getElementById('copy-email-link');
@@ -793,18 +795,6 @@ function initInteractions() {
     });
   }
 
-  // Placeholder button notifications
-  const placeholderLinks = document.querySelectorAll('.project-arrow-link');
-  placeholderLinks.forEach(link => {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const orig = link.innerHTML;
-      link.innerHTML = 'REPO LINK COMING SOON';
-      setTimeout(() => {
-        link.innerHTML = orig;
-      }, 2500);
-    });
-  });
 }
 
 /**
